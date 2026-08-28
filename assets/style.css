@@ -51,7 +51,7 @@ main {
 .content-header .github-icon {
     height: 40px;
 }
-.content-header {
+.content-header a{
     display: flex;
     gap: 10px;
     align-items: center;
@@ -67,6 +67,7 @@ main {
     flex-direction: column;
     gap: 24px;
     padding: 30px 0;
+    margin-top: 10px;
 }
 .content-container .record {
     display: flex;
@@ -90,6 +91,6 @@ footer {
     text-align: center;
     padding: 20px;
 }
-footer a {
+a {
     text-decoration: none;
 }
